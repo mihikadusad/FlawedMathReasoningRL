@@ -100,7 +100,7 @@ Requirements:
 - An OpenAI API key, for the flawed steps (the `ablation` run does not need one)
 
 ```bash
-git clone https://github.com/saraamjith/FlawedMathReasoningRL && cd FlawedMathReasoningRL
+git clone https://github.com/saraamjith/flawed-cot-rl && cd flawed-cot-rl
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e .                                # torch, transformers, trl, peft and the rest
 export FM_ROOT=/path/to/workdir                 # flawed steps, runs and results (default: ./work)
