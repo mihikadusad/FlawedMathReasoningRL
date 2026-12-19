@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flawed-math-reasoning"
+version = "1.0.0"
+description = "GRPO on math problems that start with a flawed reasoning step"
+readme = "README.md"
+requires-python = ">=3.10"
+# The versions used for the paper were not recorded. flawed/train.py needs a TRL whose GRPOConfig has max_prompt_length.
+dependencies = [
+    "torch",
+    "transformers",
+    "trl",
+    "peft",
+    "datasets",
+    "accelerate",
+    "openai",
+    "wandb",
+    "tqdm",
+    "numpy",
+    "matplotlib",
+]
+
+[tool.setuptools]
+packages = ["flawed"]
