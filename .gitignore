@@ -1,0 +1,10 @@
+work/
+__pycache__/
+*.pyc
+.venv/
+wandb/
+*.out
+*.err
+*.egg-info/
+build/
+dist/
